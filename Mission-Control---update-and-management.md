@@ -20,4 +20,7 @@ First things first. Here's a few things to know:
 `cd "C:\Program Files\MongoDB\Server\3.4\bin"` hit Enter
 now type in `mongod --remove` hit enter
 That will remove the current running service of MongoDB. 
+2. Now we need to install a new service with the MongoDB 3.6. So in the same session of Command Prompt you can navigate to new location of MongoDB by typing in `cd "C:\Program Files\MongoDB\Server\3.6\bin' and hitting Enter. Then we need to add a service so type in: `mongod --config "D:\MongoDB\mongo.config" --install` Now, as you can see the second argument is a path to config file that we will be using for the service. It was saved at the location above. If you wish to change it, just navigate to that folder and override the file. 
+3. Now, just verify that a new MongoDB service is running and is pointing at the right version of Mongo. Open Start menu and type in Services. 
+![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/mongo2.JPG)
 
