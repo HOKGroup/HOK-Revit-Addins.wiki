@@ -1,6 +1,7 @@
 # Mission Control update process:
 
 First things first. Here's a few things to know:
+* Please back up MongoDB/Mission Control before doing anything.
 * Mission Control lives on **HOK-184vs** server machine. 
 * On that machine, the actual app is located at **C:\NodeProjects\MissionControl**
 * You can access that machine by requesting permission from one of the IT managers. _James Blackadar_ is a good place to start. You will need Admin rights so ask for that right out of the gate. Once you have access rights just use RemoteDesktop to log into the machine.
