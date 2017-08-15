@@ -13,4 +13,5 @@ First things first. Here's a few things to know:
 
 * You can download MongoDB for Windows Server 2008+ x64 from this link: [MongoDB Download Page](https://www.mongodb.com/download-center#community)
 * Once you have it downloaded, you can place it in a Public Parking folder and then access it from the server machine like this: 
+![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/mongo1.JPG)
 
