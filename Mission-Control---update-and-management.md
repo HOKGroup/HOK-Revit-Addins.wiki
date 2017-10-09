@@ -41,4 +41,5 @@ That will remove the current running service of MongoDB.
 ## How to update Mission Control:
 
 * As mentioned above Mission Control lives on C:\NodeProjects\MissionControl. All you have to do is copy/replace current version of Mission Control files with the latest one in your local drive. 
+* You can just paste this path: `\\ny-fwr-l011\c$\Users\konrad.sobon\OneDrive - HOK\GoogleDrive\Work\MissionControl` where first group is your laptop/desktop name and rest is path to where Mission Control is stored.
 * You will have to restart Node.js after doing that, so just again, go to Task Scheduler and restart it there by hitting Run. 
