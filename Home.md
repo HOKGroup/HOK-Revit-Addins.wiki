@@ -3,6 +3,7 @@ Welcome to the HOK-Revit-Addins wiki!
 ## General Development: 
 
 * Code Signing: [Code Signing](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Code-Signing-of-HOK-Plug-ins)
+* Logs: [Logs](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Logs)
 ## Mission Control: 
 
 * Update Process: [Update Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Mission-Control---update-and-management)
