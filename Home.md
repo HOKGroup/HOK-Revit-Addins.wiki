@@ -11,4 +11,4 @@ Welcome to the HOK-Revit-Addins wiki!
 
 ## Beta Tools:
 
-* How to add tools to Beta Tab: [Instructions]()
+* How to add tools to Beta Tab: [Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Beta-Tools)
