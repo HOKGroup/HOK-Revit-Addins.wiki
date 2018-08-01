@@ -4,7 +4,7 @@ Beta Tools are tools that are supposed to be either in early testing phases, or 
 
 This is a tool that presents a UI to the user, and allows them to pick which beta tools they want to install. The solution for this tool can be found here: [Solution](https://github.com/HOKGroup/HOK-Revit-Addins/tree/master/HOK%20Beta%20Tools/src/HOK.BetaToolsManager) 
 
-
+![Beta Tools Manager](https://github.com/HOKGroup/HOK-Revit-Addins/blob/mission-control-1.0/_graphics/betaToolsManager.PNG)
 
 * The way that Beta Tools Manager aggregates plugins that will be available is via checking contents of the **sysvol** folder. `\\group\sysvol\group.hok.com\HOK\Tools\Revit`
 * Files are organized by Revit version first (2017, 2018 etc.), then inside of the Temp folder by their name. 
