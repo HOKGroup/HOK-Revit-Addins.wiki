@@ -8,3 +8,7 @@ Welcome to the HOK-Revit-Addins wiki!
 
 * Update Process: [Update Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Mission-Control---update-and-management)
 * Getting Started: [Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Mission-Control---update-and-management)
+
+## Beta Tools:
+
+* How to add tools to Beta Tab: [Instructions]()
