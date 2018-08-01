@@ -13,6 +13,9 @@ This is a tool that presents a UI to the user, and allows them to pick which bet
 * There is also a `Temp.dll` file located in that folder. Let's keep it there. Because Revit locks DLLs that are loaded into its context, what Beta Tools Manager does, is points or new beta tools to this temp dll when they are loaded into Revit. That allows the other (actual) dlls to remain unlocked, and if there is an update we can swap them out, and then re-point the buttons to proper dlls. 
 * All plugins by default are on an Auto-Update routine, so all of this will happen automatically when user starts Revit. 
 
+Beta Tools Manager can be compiled for `Release` or for `Debug`. When its compiled for Release mode, it points at the sysvol path. If you need to debug/test locally some Revit plugins, just compile it for Debug (Configuration called 2019 instead of 2019_Release). That will point it at the location on your desktop: `C:\Users\konrad.sobon\Desktop\BetaFiles Testing`. Same rules apply as described above. 
+
+
 ## Button Creation
 
 Beta Tools Manager when it executes, and as I have mentioned earlier, will extract DLL location from the *.addin file. Once it has the DLL, it will use its contents to generate the ribbon button and create all proper associations. Here's what's needed to make that possible. 
