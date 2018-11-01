@@ -1,11 +1,11 @@
-Currently all HOK Revit Addins can be released to users via Zombie and GitHub Releases. Zombie is an Open Source application that runs a Windows Service on user machines and pings GitHub for changes once every few hours. When a new Release is detected it attempts to install it on user machine. This process is persistent until new update successfully installs. 
+Currently all HOK Revit Addins can be released to users via **Zombie **and **GitHub Releases**. Zombie is an Open Source application that runs a Windows Service on user machines and pings GitHub for changes once every few hours. When a new Release is detected it attempts to install it on user machine. This process is persistent until new update successfully installs. 
 
 There are couple of steps that need to be taken in order to release a new update.
 
 ### GitHub Releases 
 
 * Rebuild all relevant HOK Revit Addins. This means replacing all DLLs in the `%appdata%/Autodesk/Revit/XXX/Addins` location. Please make sure to also include the contents of the `Resources` folder and *.addin manifest files. Here's a link to contents of a [ZIP file](https://github.com/HOKGroup/HOK-Revit-Addins/releases/download/0.0.0.10/2019.zip). 
-* Go to GitHub Releases [Releases](https://github.com/HOKGroup/HOK-Revit-Addins/releases) and create a new Release. Mark all changes with a "new", "improved" and "fixed" tags for reference.
+* Go to GitHub Releases [Releases](https://github.com/HOKGroup/HOK-Revit-Addins/releases) and create a new Release. Mark all changes with a _"new"_, _"improved"_ and _"fixed"_ tags for reference.
 
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/Capture.PNG)
 
@@ -30,21 +30,21 @@ There are couple of steps that need to be taken in order to release a new update
 
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/zombie6.PNG)
 
-* Make sure that zip files are scheduled to be unzipped into the right path. Zombie will pick up what the previous release was, and if any of the files are the same (they all should be unless there is a whole new version update like 2020.zip) it will attempt to put them in the same location as it was in the previous release. In case that it was not able to find a previous location for a file, it will be on the left under "Source Files". If that's the case, just create a new Target for it on the right using the "+" button, and point it to that location. So for example there is a new set of DLLs for Revit 2020 so you have a 2020.zip on the left. Create a new Target on the right, set it to %appdata%/Autodesk/Revit/Addins/2020 and drag that zip from left to right. 
-* Now that we have all of the targets resolved, we should publish the new Settings file. 
+* Make sure that zip files are scheduled to be unzipped into the right path. Zombie will pick up what the previous release was, and if any of the files are the same (they all should be unless there is a whole new version update like 2020.zip) it will attempt to put them in the same location as it was in the previous release. In case that it was not able to find a previous location for a file, it will be on the left under **"Source Files"**. If that's the case, just create a new **Target **for it on the right using the **"+"** button, and point it to that location. So for example there is a new set of DLLs for Revit 2020 so you have a 2020.zip on the left. Create a new Target on the right, set it to `%appdata%/Autodesk/Revit/Addins/2020` and drag that zip from left to right. 
+* Now that we have all of the targets resolved, we should publish the new Zombie Settings file. 
 
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/zombie4.PNG)
 
 * By pushing the commit button, Zombie Settings will be published to this repo: [Zombie Settings Repo](https://github.com/HOKGroup/Zombie_Settings). That repo has three (3) ZombieSettings files: 
-    - ZombieSettings.json
-    - ZombieSettings_beta.json
-    - ZombieSettings_test.json
+    - _ZombieSettings.json_
+    - _ZombieSettings_beta.json_
+    - _ZombieSettings_test.json_
 
-* This commit will ONLY update the ZombieSettings.json file which was specified in the Zombie UI under General>Settings Location. The other two paths are used only by NY office (_beta) so that we can release a different setting just for NY users if we need to test something on a smaller batch of users. The last one (_test) is used only by me, if I need to test something just on my machine. 
+* This commit will **ONLY **update the ZombieSettings.json (if published from NY ZombieSettings_beta.json) file which was specified in the Zombie UI under **General>Settings Location**. The other two paths are used only by NY office (_beta) so that we can release a different setting just for NY users if we need to test something on a smaller batch of users. The last one (_test) is used only by me, if I need to test something just on my machine. 
 
-!!! Important !!!
+#### !!! Important !!!
 
-* ZombieSettings.json and ZombieSettings_beta.json need to be the same, if we are just pushing an update and want all of the users to have the same thing. Please make, that once the new setting is committed to GitHub, go to that repo, and copy/paste contents of the ZombieSettings into ZombieSettings_beta. That will ensure that they both contain the same thing. Please pay attention to which file is updated by Zombie UI. If you are in New York and releasing an update that file will be pointing at the _beta settings, so copy from _beta to main settings. If you are elsewhere, copy the other way around. Changes in these files will be minimal. It's usually the Ids of files and description that changes. 
+* **ZombieSettings.json** and **ZombieSettings_beta.json** need to be the same, if we are just pushing an update and want all of the users to have the same thing. Please make, that once the new setting is committed to GitHub, go to that repo, and copy/paste contents of the ZombieSettings into ZombieSettings_beta. That will ensure that they both contain the same thing. Please pay attention to which file is updated by Zombie UI. If you are in New York and releasing an update that file will be pointing at the _beta settings, so copy from _beta to main settings. If you are elsewhere, copy the other way around. Changes in these files will be minimal. It's usually the Ids of files and description that changes. 
 
 * Ok, so once the Settings all done, we can now convert the pre-release to current release, and Zombie will take over from here. It will be triggered on all users machines and go to work. 
 
