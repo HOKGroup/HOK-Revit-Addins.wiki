@@ -36,9 +36,9 @@ There are couple of steps that need to be taken in order to release a new update
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/zombie4.PNG)
 
 * By pushing the commit button, Zombie Settings will be published to this repo: [Zombie Settings Repo](https://github.com/HOKGroup/Zombie_Settings). That repo has three (3) ZombieSettings files: 
-- ZombieSettings.json
-- ZombieSettings_beta.json
-- ZombieSettings_test.json
+    - ZombieSettings.json
+    - ZombieSettings_beta.json
+    - ZombieSettings_test.json
 
 * This commit will ONLY update the ZombieSettings.json file which was specified in the Zombie UI under General>Settings Location. The other two paths are used only by NY office (_beta) so that we can release a different setting just for NY users if we need to test something on a smaller batch of users. The last one (_test) is used only by me, if I need to test something just on my machine. 
 
