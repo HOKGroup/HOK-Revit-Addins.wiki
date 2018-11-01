@@ -27,6 +27,9 @@ There are couple of steps that need to be taken in order to release a new update
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/zombie2.PNG)
 
 * Clicking on that button will put Zombie into a pre-release mode. That means that any updates from the Zombie Service that is still running in the background will be ignored for now. Let's navigate to Mappings. 
+
+![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/zombie6.PNG)
+
 * Make sure that zip files are scheduled to be unzipped into the right path. Zombie will pick up what the previous release was, and if any of the files are the same (they all should be unless there is a whole new version update like 2020.zip) it will attempt to put them in the same location as it was in the previous release. In case that it was not able to find a previous location for a file, it will be on the left under "Source Files". If that's the case, just create a new Target for it on the right using the "+" button, and point it to that location. So for example there is a new set of DLLs for Revit 2020 so you have a 2020.zip on the left. Create a new Target on the right, set it to %appdata%/Autodesk/Revit/Addins/2020 and drag that zip from left to right. 
 * Now that we have all of the targets resolved, we should publish the new Settings file. 
 
