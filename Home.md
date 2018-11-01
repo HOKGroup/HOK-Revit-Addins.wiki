@@ -4,8 +4,9 @@ Welcome to the HOK-Revit-Addins wiki!
 
 * Code Signing: [Code Signing](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Code-Signing-of-HOK-Plug-ins)
 * Logs: [Logs](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Logs)
+* Update Releases: [Updates](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Releasing-a-new-update-via-Zombie-and-GitHub-Releases)
+
 ## Mission Control: 
-* Update Releases: [Updates](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Releasing-a-new-update-via-Zombie-and-GitHub-Releases).
 
 * Update Process: [Update Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Mission-Control---update-and-management)
 * Getting Started: [Instructions](https://github.com/HOKGroup/HOK-Revit-Addins/wiki/Mission-Control---update-and-management)
