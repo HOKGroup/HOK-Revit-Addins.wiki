@@ -9,6 +9,6 @@ There are couple of steps that need to be taken in order to release a new update
 
 * Assign a new **Tag** to the release. Make sure that the tag version is **higher** than that of the previous release. Zombie uses Semantic version numbering to analyze these tags in order to figure out which version is higher. 
 * ZIP and upload DLLs and manifest files discussed in previous point. Make sure that ZIPs are named after the version of Revit that they correspond to. That will make it easier to sort out later. 2019.zip is for Revit 2019 plugins etc. 
-* Check "this is a pre-release" checkbox. For now, we only need to publish this as a pre-release. We will use Zombie next to create a new settings file, and change the status of the release. Your release should look like this: 
+* Check **"this is a pre-release"** checkbox. For now, we only need to publish this as a pre-release. We will use Zombie next to create a new settings file, and change the status of the release. Your release should look like this: 
 
 ![](https://github.com/HOKGroup/HOK-Revit-Addins/blob/master/_graphics/missionControl-documentation/release.PNG)
